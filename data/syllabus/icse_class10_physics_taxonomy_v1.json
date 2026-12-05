@@ -1,0 +1,248 @@
+{
+  "taxonomy_version": "icse_class10_physics_v1_1",
+  "board": "ICSE",
+  "class_level": "Class X",
+  "subject": "Physics",
+  "entries": [
+    {
+      "curriculum_topic_id": "icse.10.phy.em.mag_field.parallel_conductors",
+      "chapter": "Electromagnetism",
+      "topic": "Magnetic effect of current",
+      "subtopic": "Magnetic field of straight & parallel conductors",
+      "learning_objective": "Determine resultant magnetic field direction and cancellation between parallel current-carrying conductors using right-hand thumb rule",
+      "keywords": ["parallel wires", "parallel conductors", "midpoint", "carrying equal current", "magnetic field at the midpoint", "vertically upward", "vertically downward", "straight conductor", "right hand thumb rule", "right-hand thumb rule"],
+      "strong_phrases": ["parallel wires", "midpoint", "carrying equal current", "equal current in the same direction"],
+      "supporting_concepts": ["Right-hand thumb rule", "Superposition of magnetic fields"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.mag_field.solenoid_field_pattern",
+      "chapter": "Electromagnetism",
+      "topic": "Magnetic effect of current",
+      "subtopic": "Magnetic field pattern inside a solenoid",
+      "learning_objective": "Identify that the magnetic field inside a current-carrying solenoid is approximately uniform and represented by parallel, equidistant field lines along its axis",
+      "keywords": ["solenoid", "inside a solenoid", "inside a current-carrying solenoid", "inside a current - carrying solenoid", "pattern of the magnetic field", "uniform magnetic field", "magnetic field lines", "equidistant", "parallel lines"],
+      "strong_phrases": ["inside a current-carrying solenoid", "inside a current - carrying solenoid", "pattern of the magnetic field", "magnetic field produced inside", "uniform magnetic field"],
+      "supporting_concepts": ["Uniform axial field inside a solenoid", "Properties of magnetic field lines"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.mag_field.uniform_field_lines",
+      "chapter": "Electromagnetism",
+      "topic": "Magnetic effect of current",
+      "subtopic": "Uniform magnetic field representation",
+      "learning_objective": "Identify and draw parallel equidistant field lines representing a uniform magnetic field",
+      "keywords": ["uniform magnetic field", "equidistant", "parallel lines", "diagram represents a uniform magnetic field"],
+      "strong_phrases": ["diagram represents a uniform magnetic field", "equidistant parallel lines"],
+      "supporting_concepts": ["Properties of magnetic field lines"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.mag_field.compass_solenoid",
+      "chapter": "Electromagnetism",
+      "topic": "Magnetic effect of current",
+      "subtopic": "Magnetic field around a coil and compass deflection",
+      "learning_objective": "Explain how switching current in a coil produces a magnetic field that deflects a nearby magnetic compass",
+      "keywords": ["compass", "magnetic compass", "deflection", "switch", "coil", "polarity", "oersted", "needle deflects"],
+      "strong_phrases": ["magnetic compass", "compass needle", "switch is closed", "switch s1", "switch s"],
+      "supporting_concepts": ["Oersted's experiment", "Magnetic field of a current-carrying coil"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.electromagnet.core_materials",
+      "chapter": "Electromagnetism",
+      "topic": "Electromagnets",
+      "subtopic": "Electromagnet core materials",
+      "learning_objective": "Explain why soft iron is preferred over steel for the core of an electromagnet (high permeability, low retentivity)",
+      "keywords": ["soft iron", "electromagnet", "core of an electromagnet", "steel", "retentivity", "demagnetised", "demagnetized", "temporary magnet", "permanent magnet"],
+      "strong_phrases": ["soft iron", "electromagnet", "core of an electromagnet"],
+      "supporting_concepts": ["Low retentivity of soft iron", "Temporary vs permanent magnetism"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.dc_motor.principle_and_parts",
+      "chapter": "Electromagnetism",
+      "topic": "Force on a current-carrying conductor & DC motor",
+      "subtopic": "DC motor working principle",
+      "learning_objective": "State the working principle of a DC motor (force/couple on a current-carrying coil in a magnetic field) and energy conversion",
+      "keywords": ["d.c. motor", "dc motor", "electric motor", "fleming's left hand rule", "principle on which a d.c. motor", "principle of a dc motor", "rotates in a magnetic field", "state the principle"],
+      "strong_phrases": ["principle on which a d.c. motor", "principle on which", "working principle of a d.c. motor", "working principle of a dc motor"],
+      "supporting_concepts": ["Force on current-carrying conductor in magnetic field", "Electrical to mechanical energy conversion"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.dc_motor.split_ring_commutator",
+      "chapter": "Electromagnetism",
+      "topic": "Force on a current-carrying conductor & DC motor",
+      "subtopic": "Function of split-ring commutator in a DC motor",
+      "learning_objective": "Explain how split rings reverse the direction of current in the armature coil after every half rotation to maintain unidirectional torque",
+      "keywords": ["split ring", "split rings", "commutator", "half rotation", "reverse the direction of current", "function of split"],
+      "strong_phrases": ["split ring", "split rings", "function of split", "split-ring commutator", "commutator"],
+      "supporting_concepts": ["Current reversal every half cycle", "Unidirectional rotation in DC motor"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.dc_motor.speed_factors",
+      "chapter": "Electromagnetism",
+      "topic": "Force on a current-carrying conductor & DC motor",
+      "subtopic": "Factors affecting speed of a DC motor",
+      "learning_objective": "Identify ways to increase the speed of rotation of a DC motor (strength of current, number of turns, area of coil, magnetic field strength)",
+      "keywords": ["speed of rotation", "increase the speed", "d.c. motor", "dc motor", "number of turns", "strength of current", "magnetic field strength", "area of coil"],
+      "strong_phrases": ["speed of rotation", "speed of a d.c. motor", "speed of rotation of the motor"],
+      "supporting_concepts": ["Torque on a current-carrying coil"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.induction.applications",
+      "chapter": "Electromagnetism",
+      "topic": "Electromagnetic induction",
+      "subtopic": "Applications of electromagnetic induction",
+      "learning_objective": "Identify devices operating on electromagnetic induction (AC generator/dynamo) as distinct from motors or heating devices",
+      "keywords": ["electromagnetic induction", "a.c. generator", "ac generator", "dynamo", "works on the principle of electromagnetic induction", "which of the following devices"],
+      "strong_phrases": ["principle of electromagnetic induction", "works on the principle of electromagnetic induction", "a.c. generator", "ac generator"],
+      "supporting_concepts": ["Induced EMF in moving coils and changing fields"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.induction.faraday_laws",
+      "chapter": "Electromagnetism",
+      "topic": "Electromagnetic induction",
+      "subtopic": "Faraday's laws of electromagnetic induction",
+      "learning_objective": "State both of Faraday's laws linking changing magnetic flux to induced EMF and its magnitude (rate of change of flux)",
+      "keywords": ["faraday", "faraday's law", "faraday's laws", "magnetic flux", "induced emf", "induced e.m.f", "rate of change of magnetic flux"],
+      "strong_phrases": ["faraday's law", "faraday's laws", "state faraday"],
+      "supporting_concepts": ["Magnetic flux linkage", "Rate of change of magnetic flux"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.induction.lenz_law_energy",
+      "chapter": "Electromagnetism",
+      "topic": "Electromagnetic induction",
+      "subtopic": "Lenz's law and conservation of energy",
+      "learning_objective": "Explain how Lenz's law obeys conservation of energy because mechanical work done against the opposing magnetic force converts into electrical energy",
+      "keywords": ["lenz", "lenz's law", "conservation of energy", "law of conservation of energy", "opposes the cause", "mechanical work", "induced current opposes"],
+      "strong_phrases": ["lenz's law", "conservation of energy", "based on the law of conservation"],
+      "supporting_concepts": ["Opposition to change in flux", "Mechanical work to electrical energy conversion"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.transformer.identification",
+      "chapter": "Electromagnetism",
+      "topic": "Transformers",
+      "subtopic": "Transformer identification (step-up vs step-down)",
+      "learning_objective": "Identify a step-up or step-down transformer from relative primary and secondary turn counts or voltage levels and justify the classification",
+      "keywords": ["transformer", "type of transformer", "step-down", "step-up", "step down", "step up", "identify the transformer", "identify the type of transformer", "number of turns", "primary coil", "secondary coil", "turns ratio"],
+      "strong_phrases": ["identify the type of transformer", "identify the transformer", "type of transformer", "step-down transformer", "step-up transformer"],
+      "supporting_concepts": ["Turns ratio Vs/Vp = Ns/Np"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.em.transformer.winding_thickness",
+      "chapter": "Electromagnetism",
+      "topic": "Transformers",
+      "subtopic": "Transformer current relationship and winding thickness",
+      "learning_objective": "Explain which transformer coil uses thicker copper wire by linking lower voltage to higher current (VpIp = VsIs) and lower resistance / Joule heating",
+      "keywords": ["thicker", "thick wire", "winding", "primary", "secondary", "coil", "transformer", "heavier current", "higher current", "resistance", "i2r", "copper wire"],
+      "strong_phrases": ["coil is made of thicker", "made of thicker wire", "wire is thicker", "which of the wire is thicker", "which coil", "thicker wire"],
+      "supporting_concepts": ["Power conservation VpIp = VsIs", "Resistance inversely proportional to cross-sectional area"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.heat.calorimetry.heat_capacity",
+      "chapter": "Calorimetry",
+      "topic": "Heat capacity and specific heat capacity",
+      "subtopic": "Calculating heat absorbed using Q = mcΔT",
+      "learning_objective": "Calculate thermal energy absorbed or released using Q = m c ΔT with consistent SI units (kg, J kg⁻¹ K⁻¹, K or °C)",
+      "keywords": ["heat absorbed", "specific heat capacity", "specific heat", "temperature rises", "mcδt", "q = mc", "kj", "joule", "calorimetry", "mass of metal", "thermal capacity"],
+      "strong_phrases": ["specific heat capacity", "heat absorbed", "temperature rises from", "j kg"],
+      "supporting_concepts": ["Q = m c ΔT", "Unit conversion J to kJ"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.heat.calorimetry.latent_heat_phase_change",
+      "chapter": "Calorimetry",
+      "topic": "Change of phase and latent heat",
+      "subtopic": "Latent heat and phase-change calorimetry",
+      "learning_objective": "Apply heat balance (heat lost = heat gained) to phase-change problems combining sensible heat (Q = mcΔT) and latent heat of fusion or vaporization (Q = mL)",
+      "keywords": ["ice", "melts", "melting", "latent heat", "specific latent heat", "fusion", "vaporization", "steam", "ice at", "grams of ice", "water from", "heat lost", "heat gained"],
+      "strong_phrases": ["latent heat", "specific latent heat", "latent heat of ice", "latent heat of fusion", "grams of ice", "ice at"],
+      "supporting_concepts": ["Latent heat Q = mL", "Sensible heat Q = mcΔT", "Heat lost = Heat gained"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.heat.calorimetry.method_of_mixtures_sensible",
+      "chapter": "Calorimetry",
+      "topic": "Principle of mixtures",
+      "subtopic": "Method of mixtures (sensible heat without phase change)",
+      "learning_objective": "Apply the principle of calorimetry (heat lost = heat gained) to sensible-heat mixtures involving a calorimeter, water, and a heated solid with no phase change",
+      "keywords": ["calorimeter", "mixture", "final temperature", "dropped into", "stirring", "mass of water", "heat lost", "heat gained", "copper vessel", "copper calorimeter"],
+      "strong_phrases": ["calorimeter of mass", "final temperature of the mixture", "dropped into the calorimeter", "mass of water used", "copper calorimeter"],
+      "supporting_concepts": ["Heat lost = Heat gained", "Thermal capacity of calorimeter", "Sensible heat Q = mcΔT"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.elec.circuits.ohms_law_resistance",
+      "chapter": "Current Electricity",
+      "topic": "Ohm's law and electrical circuits",
+      "subtopic": "Resistance, series/parallel combinations, EMF and internal resistance",
+      "learning_objective": "Apply Ohm's law, equivalent resistance rules, and terminal voltage relations to DC circuits",
+      "keywords": ["ohm's law", "resistor", "resistance", "ammeter", "voltmeter", "internal resistance", "terminal voltage", "series and parallel", "equivalent resistance", "potential difference"],
+      "strong_phrases": ["ohm's law", "equivalent resistance", "internal resistance", "terminal voltage"],
+      "supporting_concepts": ["V = IR", "Series and parallel resistance"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.elec.power.household_circuits",
+      "chapter": "Household Circuits",
+      "topic": "Electrical power, energy and safety",
+      "subtopic": "Electric power, kWh billing, fuse and earthing",
+      "learning_objective": "Calculate electrical power/energy and explain safety functions of fuse, earthing, and MCB",
+      "keywords": ["kwh", "kilowatt-hour", "fuse", "earthing", "live wire", "neutral wire", "earth wire", "three-pin plug", "electrical power", "wattage"],
+      "strong_phrases": ["kilowatt-hour", "live wire", "earth wire", "rating of fuse"],
+      "supporting_concepts": ["P = VI = I²R = V²/R", "Domestic safety devices"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.mech.force.moments_equilibrium",
+      "chapter": "Force",
+      "topic": "Turning forces and equilibrium",
+      "subtopic": "Moment of force, principle of moments, centre of gravity",
+      "learning_objective": "Apply the principle of moments and locate centre of gravity for rigid bodies in equilibrium",
+      "keywords": ["moment of force", "torque", "pivot", "fulcrum", "metre rule", "meter rule", "centre of gravity", "center of gravity", "uniform circular motion", "centripetal"],
+      "strong_phrases": ["moment of force", "principle of moments", "centre of gravity", "uniform circular motion"],
+      "supporting_concepts": ["Clockwise moment = Anticlockwise moment"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.mech.work_energy.conservation",
+      "chapter": "Work, Energy and Power",
+      "topic": "Work, power and mechanical energy",
+      "subtopic": "Work-energy theorem, kinetic/potential energy and mechanical power",
+      "learning_objective": "Calculate mechanical work, kinetic and potential energy transformations, and power",
+      "keywords": ["kinetic energy", "potential energy", "work done", "horsepower", "mechanical power", "pendulum", "free fall"],
+      "strong_phrases": ["kinetic energy", "potential energy", "work-energy theorem"],
+      "supporting_concepts": ["KE = 1/2 mv²", "PE = mgh"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.mech.machines.pulleys_levers",
+      "chapter": "Machines",
+      "topic": "Simple machines",
+      "subtopic": "Mechanical advantage, velocity ratio, efficiency and pulley systems",
+      "learning_objective": "Compute MA, VR, and efficiency for levers and block-and-tackle pulley systems",
+      "keywords": ["mechanical advantage", "velocity ratio", "efficiency", "pulley", "block and tackle", "lever", "load", "effort"],
+      "strong_phrases": ["mechanical advantage", "velocity ratio", "block and tackle"],
+      "supporting_concepts": ["η = MA / VR"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.light.refraction.snell_prism_lens",
+      "chapter": "Light",
+      "topic": "Refraction and lenses",
+      "subtopic": "Refractive index, total internal reflection, prisms and thin lenses",
+      "learning_objective": "Apply Snell's law, critical angle / TIR, and lens ray diagrams & formula",
+      "keywords": ["refraction", "refractive index", "snell", "critical angle", "total internal reflection", "prism", "convex lens", "concave lens", "focal length", "power of a lens", "spectrum", "dispersion"],
+      "strong_phrases": ["refractive index", "total internal reflection", "focal length", "convex lens"],
+      "supporting_concepts": ["1/v - 1/u = 1/f", "Snell's law"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.sound.waves.echo_resonance",
+      "chapter": "Sound",
+      "topic": "Reflection of sound and vibrations",
+      "subtopic": "Echoes, natural/damped/forced vibrations, resonance and loudness/pitch",
+      "learning_objective": "Calculate echo distances and distinguish resonance, pitch, loudness, and quality",
+      "keywords": ["echo", "sonar", "ultrasonic", "resonance", "natural vibration", "forced vibration", "pitch", "loudness", "decibel", "timbre"],
+      "strong_phrases": ["reflection of sound", "resonance", "natural frequency"],
+      "supporting_concepts": ["d = vt/2", "Characteristics of sound"]
+    },
+    {
+      "curriculum_topic_id": "icse.10.phy.modern.radioactivity.nuclear",
+      "chapter": "Radioactivity",
+      "topic": "Atomic nucleus and radioactivity",
+      "subtopic": "Alpha, beta, gamma emissions, nuclear fission and fusion",
+      "learning_objective": "Balance nuclear decay equations and compare alpha, beta, and gamma radiations",
+      "keywords": ["radioactivity", "alpha particle", "beta particle", "gamma ray", "isotopes", "isobars", "nuclear fission", "nuclear fusion", "mass defect", "atomic number"],
+      "strong_phrases": ["alpha particle", "beta particle", "nuclear fission", "nuclear fusion"],
+      "supporting_concepts": ["Conservation of mass number and atomic number"]
+    }
+  ]
+}

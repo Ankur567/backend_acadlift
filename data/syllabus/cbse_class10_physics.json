@@ -1,0 +1,55 @@
+{
+  "board": "CBSE",
+  "source": "CBSE Class 10 Science (Physics units) curriculum 2025-26",
+  "classes": {
+    "10": {
+      "subject": "Physics",
+      "chapters": [
+        {
+          "title": "Light - Reflection and Refraction",
+          "topics": [
+            "Spherical mirrors",
+            "Mirror formula and magnification",
+            "Laws of refraction",
+            "Refractive index",
+            "Spherical lenses",
+            "Lens formula and magnification",
+            "Power of a lens"
+          ]
+        },
+        {
+          "title": "The Human Eye and the Colourful World",
+          "topics": [
+            "Structure and functioning of the human eye",
+            "Defects of vision and correction",
+            "Refraction through a prism",
+            "Dispersion of light",
+            "Scattering of light"
+          ]
+        },
+        {
+          "title": "Electricity",
+          "topics": [
+            "Electric current and potential difference",
+            "Ohm's law",
+            "Resistance and resistivity",
+            "Series and parallel combination of resistors",
+            "Heating effect of electric current",
+            "Electric power"
+          ]
+        },
+        {
+          "title": "Magnetic Effects of Electric Current",
+          "topics": [
+            "Magnetic field and field lines",
+            "Field due to a current-carrying conductor",
+            "Force on a current-carrying conductor",
+            "Fleming's left-hand rule",
+            "Direct current and alternating current",
+            "Domestic electric circuits"
+          ]
+        }
+      ]
+    }
+  }
+}

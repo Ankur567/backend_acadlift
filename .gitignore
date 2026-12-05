@@ -1,0 +1,9 @@
+.env
+acadvenv/
+__pycache__/
+*.py[cod]
+output/
+.DS_Store
+.env.auth.generated
+.env.*
+!.env.example

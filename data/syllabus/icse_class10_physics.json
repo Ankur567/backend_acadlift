@@ -1,0 +1,132 @@
+{
+  "board": "ICSE",
+  "source": "CISCE Class 10 Physics syllabus 2025-26",
+  "classes": {
+    "10": {
+      "subject": "Physics",
+      "chapters": [
+        {
+          "title": "Force",
+          "topics": [
+            "Moment of a force / torque",
+            "Equilibrium of forces",
+            "Centre of gravity",
+            "Uniform circular motion",
+            "Centripetal and centrifugal force"
+          ]
+        },
+        {
+          "title": "Work, Energy and Power",
+          "topics": [
+            "Work W = FS cosθ",
+            "Potential energy U = mgh",
+            "Kinetic energy K = ½mv²",
+            "Power P = W/t",
+            "Conservation of energy",
+            "Forms of energy and conversion"
+          ]
+        },
+        {
+          "title": "Machines",
+          "topics": [
+            "Levers",
+            "Pulleys",
+            "Mechanical advantage",
+            "Velocity ratio",
+            "Efficiency"
+          ]
+        },
+        {
+          "title": "Refraction of Light at Plane Surfaces",
+          "topics": [
+            "Laws of refraction",
+            "Refractive index",
+            "Lateral displacement",
+            "Real and apparent depth",
+            "Total internal reflection",
+            "Critical angle",
+            "Prism"
+          ]
+        },
+        {
+          "title": "Refraction Through a Lens",
+          "topics": [
+            "Convex and concave lenses",
+            "Ray diagrams",
+            "Lens formula",
+            "Magnification",
+            "Power of a lens"
+          ]
+        },
+        {
+          "title": "Spectrum",
+          "topics": [
+            "Dispersion of white light",
+            "Prism spectrum",
+            "Electromagnetic spectrum",
+            "Scattering of light"
+          ]
+        },
+        {
+          "title": "Sound",
+          "topics": [
+            "Reflection of sound",
+            "Echoes",
+            "Natural, forced and damped vibrations",
+            "Resonance",
+            "Loudness, pitch and quality"
+          ]
+        },
+        {
+          "title": "Current Electricity",
+          "topics": [
+            "Ohm's law",
+            "Resistance and resistivity",
+            "Series and parallel circuits",
+            "Internal resistance",
+            "Electrical energy and power"
+          ]
+        },
+        {
+          "title": "Household Circuits",
+          "topics": [
+            "Household wiring",
+            "Fuse and MCB",
+            "Earthing",
+            "Three-pin plug",
+            "Safety precautions"
+          ]
+        },
+        {
+          "title": "Electromagnetism",
+          "topics": [
+            "Magnetic effect of current",
+            "Electromagnetic induction",
+            "DC motor",
+            "AC generator",
+            "Transformer"
+          ]
+        },
+        {
+          "title": "Calorimetry",
+          "topics": [
+            "Heat capacity",
+            "Specific heat capacity",
+            "Method of mixtures",
+            "Latent heat",
+            "Change of state"
+          ]
+        },
+        {
+          "title": "Radioactivity",
+          "topics": [
+            "Alpha, beta and gamma radiation",
+            "Nuclear changes",
+            "Fission and fusion",
+            "Uses and hazards of radioactivity"
+          ]
+        }
+      ]
+    }
+  }
+}

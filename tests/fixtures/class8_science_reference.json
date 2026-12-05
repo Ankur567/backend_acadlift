@@ -1,0 +1,35 @@
+{
+  "label": "SAMPLE",
+  "description": "Labeled sample Class 8 science reference — NOT real teacher-reviewed production data. Replace with consented teacher scores for real benchmarks.",
+  "class_level": 8,
+  "subject": "Science",
+  "questions": [
+    {
+      "number": "1",
+      "max_marks": 5,
+      "awarded_marks": 3,
+      "status": "partial",
+      "misconceptions": [],
+      "missing_concepts": ["Role of chlorophyll"],
+      "mapping_ok": true
+    },
+    {
+      "number": "2",
+      "max_marks": 3,
+      "awarded_marks": 2,
+      "status": "partial",
+      "misconceptions": [],
+      "missing_concepts": [],
+      "mapping_ok": true
+    },
+    {
+      "number": "3",
+      "max_marks": 2,
+      "awarded_marks": 2,
+      "status": "strong",
+      "misconceptions": [],
+      "missing_concepts": [],
+      "mapping_ok": true
+    }
+  ]
+}

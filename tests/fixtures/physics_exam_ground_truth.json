@@ -1,0 +1,166 @@
+{
+  "fixture_name": "class10_physics_pre_annual_regression",
+  "note": "Manually verified against original question paper and answer script page images. Contains zero student PII. Used strictly for regression assertions, never inside production logic.",
+  "expected_parent_ids": ["1", "2", "3", "4", "5", "6", "7", "8"],
+  "expected_parent_marks": {
+    "1": 4,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 3,
+    "8": 3
+  },
+  "expected_total_marks": 20,
+  "expected_parent_count": 8,
+  "expected_assessable_unit_count": 14,
+  "expected_explicit_subquestion_count": 10,
+  "teacher_awarded_score_reference": {
+    "score": 6,
+    "max_marks": 20,
+    "usage_note": "Reference only; never passed into independent AI grading."
+  },
+  "expected_units": [
+    {
+      "question_id": "1.i",
+      "parent_id": "1",
+      "concept": "Magnetic field due to parallel wires",
+      "expected_marks": 1,
+      "marks_allocation": "explicit",
+      "expected_question_summary": "MCQ: Resultant magnetic field midway between two horizontal parallel wires carrying current I",
+      "expected_answer_state": "answered",
+      "expected_answer_keywords": ["vertically downward"]
+    },
+    {
+      "question_id": "1.ii",
+      "parent_id": "1",
+      "concept": "Magnetic field inside a solenoid",
+      "expected_marks": 1,
+      "marks_allocation": "explicit",
+      "expected_question_summary": "MCQ (graphical options): Pattern of magnetic field produced inside a current-carrying solenoid",
+      "expected_answer_state": "answered",
+      "expected_answer_keywords": ["a", "1581_1018"]
+    },
+    {
+      "question_id": "1.iii",
+      "parent_id": "1",
+      "concept": "Electromagnetic induction applications",
+      "expected_marks": 1,
+      "marks_allocation": "explicit",
+      "expected_question_summary": "MCQ: Device working based on electromagnetic induction (both 'b' and 'c')",
+      "expected_answer_state": "answered",
+      "expected_answer_keywords": ["both", "b", "c"]
+    },
+    {
+      "question_id": "1.iv",
+      "parent_id": "1",
+      "concept": "Specific heat capacity",
+      "expected_marks": 1,
+      "marks_allocation": "explicit",
+      "expected_question_summary": "MCQ: Heat absorbed by 250 gm aluminum block heated from 25°C to 75°C",
+      "expected_answer_state": "answered",
+      "expected_answer_keywords": ["11.25"]
+    },
+    {
+      "question_id": "2",
+      "parent_id": null,
+      "concept": "Latent heat and calorimetry",
+      "expected_marks": 2,
+      "marks_allocation": "explicit",
+      "expected_question_summary": "Grams of ice at -14°C needed to cool 200 gm water from 25°C to 10°C",
+      "expected_answer_state": "not_answered",
+      "expected_answer_keywords": []
+    },
+    {
+      "question_id": "3",
+      "parent_id": null,
+      "concept": "Electromagnet core materials",
+      "expected_marks": 2,
+      "marks_allocation": "explicit",
+      "expected_question_summary": "Why soft iron is used instead of steel as core of electromagnet",
+      "expected_answer_state": "answered",
+      "expected_answer_keywords": ["soft", "temporary", "steel"]
+    },
+    {
+      "question_id": "4",
+      "parent_id": null,
+      "concept": "Magnetic effect of electric current",
+      "expected_marks": 2,
+      "marks_allocation": "explicit",
+      "expected_question_summary": "Magnetic compass near coil AB: state whether switch S1 is open or closed and explain",
+      "expected_answer_state": "answered",
+      "expected_answer_keywords": ["compass", "south", "deflection"]
+    },
+    {
+      "question_id": "5.a",
+      "parent_id": "5",
+      "concept": "DC motor principle",
+      "expected_marks": null,
+      "marks_allocation": "shared_parent",
+      "expected_question_summary": "DC motor: the principle on which the device is based",
+      "expected_answer_state": "crossed_out",
+      "expected_answer_keywords": ["principle"]
+    },
+    {
+      "question_id": "5.b",
+      "parent_id": "5",
+      "concept": "Split rings",
+      "expected_marks": null,
+      "marks_allocation": "shared_parent",
+      "expected_question_summary": "DC motor: function of split rings",
+      "expected_answer_state": "not_answered",
+      "expected_answer_keywords": []
+    },
+    {
+      "question_id": "6.a",
+      "parent_id": "6",
+      "concept": "Transformer identification",
+      "expected_marks": null,
+      "marks_allocation": "shared_parent",
+      "expected_question_summary": "Transformer diagram: identify the type of transformer with logic",
+      "expected_answer_state": "answered",
+      "expected_answer_keywords": ["step", "coil"]
+    },
+    {
+      "question_id": "6.b",
+      "parent_id": "6",
+      "concept": "Transformer wire thickness",
+      "expected_marks": null,
+      "marks_allocation": "shared_parent",
+      "expected_question_summary": "Transformer: which wire is thicker (primary or secondary) and why",
+      "expected_answer_state": "answered",
+      "expected_answer_keywords": ["thicker", "volts"]
+    },
+    {
+      "question_id": "7.a",
+      "parent_id": "7",
+      "concept": "Faraday's laws",
+      "expected_marks": null,
+      "marks_allocation": "shared_parent",
+      "expected_question_summary": "State Faraday's laws of electromagnetic induction",
+      "expected_answer_state": "answered",
+      "expected_answer_keywords": ["faraday", "induced"]
+    },
+    {
+      "question_id": "7.b",
+      "parent_id": "7",
+      "concept": "Lenz's law and energy conservation",
+      "expected_marks": null,
+      "marks_allocation": "shared_parent",
+      "expected_question_summary": "Explain energy conservation law with Lenz's law",
+      "expected_answer_state": "answered",
+      "expected_answer_keywords": ["len", "energy conservation"]
+    },
+    {
+      "question_id": "8",
+      "parent_id": null,
+      "concept": "Principle of calorimetry",
+      "expected_marks": 3,
+      "marks_allocation": "explicit",
+      "expected_question_summary": "Calorimeter numerical: find mass of water used in calorimeter",
+      "expected_answer_state": "not_answered",
+      "expected_answer_keywords": []
+    }
+  ]
+}
