@@ -5,7 +5,7 @@
 - **AuthN:** AWS Cognito User Pools — email **or** phone + password  
   - **Local / dev:** `acadlift`  
   - **Production:** `acadlift-prod` (separate pool — users do not collide with local)
-- **AuthZ + profiles:** Amazon RDS Postgres — roles and teacher/student profile data (not Cognito groups)
+- **AuthZ + profiles:** Postgres 16 in Docker on the API's Lightsail host — roles and teacher/student profile data (not Cognito groups)
 
 ## Provisioned resources (ap-south-1, profile `bsm-cognito`)
 
@@ -14,11 +14,27 @@
 | Cognito pool (dev/local) | `acadlift` |
 | Cognito pool (prod) | `acadlift-prod` |
 | App client (each pool) | `acadlift-web` (public, no secret) |
-| RDS dev | `acadlift-dev` (public, SG locked to developer IP) |
-| RDS prod | `acadlift-prod` (private / VPC only) |
+| API host | Lightsail `acadlift-api-micro` (1 GB), static IP `acadlift-api-ip`, `api.acadlift.com` |
+| Postgres | Docker container `acadlift-postgres` on the API host, `127.0.0.1:5432` only |
+| DB backups | `s3://acad-lift-repo/db-backups/` (nightly, 30-day expiry) |
 
-Re-run / create: `AWS_PROFILE=bsm-cognito ./scripts/provision_auth_infra.sh`  
+Re-run / create Cognito: `AWS_PROFILE=bsm-cognito ./scripts/provision_auth_infra.sh`  
 Outputs land in `backend/.env.auth.generated` (gitignored).
+
+## Postgres
+
+`backend/deploy/postgres/docker-compose.yml` runs Postgres 16 (same file locally and on the server):
+
+```bash
+cd backend/deploy/postgres
+cp .env.example .env            # set POSTGRES_PASSWORD
+docker compose up -d
+```
+
+Then `DATABASE_URL=postgresql+psycopg://acadlift:<POSTGRES_PASSWORD>@127.0.0.1:5432/acadlift`.
+
+On the server, `scripts/backup_db.sh` runs from ec2-user's crontab at 21:00 UTC (02:30 IST) and
+uploads a `pg_dump -Fc` to S3. The restore command is in the script header.
 
 ## Local env
 
@@ -28,7 +44,7 @@ Outputs land in `backend/.env.auth.generated` (gitignored).
 COGNITO_REGION=ap-south-1
 COGNITO_USER_POOL_ID=…          # from COGNITO_USER_POOL_ID_DEV
 COGNITO_APP_CLIENT_ID=…         # from COGNITO_APP_CLIENT_ID_DEV
-DATABASE_URL=postgresql+psycopg://acadlift:…@acadlift-dev.…:5432/acadlift
+DATABASE_URL=postgresql+psycopg://acadlift:…@127.0.0.1:5432/acadlift   # local Docker Postgres
 ```
 
 **frontend/.env.local** — same **dev** pool
@@ -55,7 +71,7 @@ On the **prod** backend host:
 COGNITO_REGION=ap-south-1
 COGNITO_USER_POOL_ID=<COGNITO_USER_POOL_ID_PROD>
 COGNITO_APP_CLIENT_ID=<COGNITO_APP_CLIENT_ID_PROD>
-DATABASE_URL=<DATABASE_URL_PROD>
+DATABASE_URL=postgresql+psycopg://acadlift:<POSTGRES_PASSWORD>@127.0.0.1:5432/acadlift
 ```
 
 Then **rebuild/redeploy** the frontend so `NEXT_PUBLIC_*` values are baked in.
@@ -66,7 +82,7 @@ IDs are written to `backend/.env.auth.generated` after provisioning.
 
 1. `/signup` — email or phone + password + Teacher/Student role  
 2. Confirm code (email or SMS)  
-3. `/onboarding` — role-specific profile → RDS  
+3. `/onboarding` — role-specific profile → Postgres  
 4. `/app`, `/teacher`, `/student` require Cognito session + completed profile  
 
 ## API
@@ -88,6 +104,5 @@ On API boot, `init_db()` also ensures tables exist and seeds roles (`teacher`, `
 ## Notes
 
 - Phone signup needs Cognito SMS (SNS). New accounts may need SNS sandbox / production access; email signup works immediately.  
-- If your public IP changes, update the `acadlift-rds-dev` security group to allow `5432` from your new IP.  
-- Prod RDS is not reachable from a laptop; use the **dev** `DATABASE_URL` for local work.  
+- Prod Postgres listens on `127.0.0.1` only; to inspect it from a laptop use an SSH tunnel (`ssh -L 5433:127.0.0.1:5432 ec2-user@api.acadlift.com`).  
 - Do **not** point prod at the `acadlift` (dev) pool — that causes “user already exists” collisions with local signups.

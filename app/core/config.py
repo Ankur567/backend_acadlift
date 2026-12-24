@@ -7,6 +7,8 @@ from pathlib import Path
 
 BACKEND_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = BACKEND_ROOT / "data"
+RAG_DATA_DIR = DATA_DIR / "rag"
+WEBSITE_RAG_INDEX_PATH = RAG_DATA_DIR / "website_knowledge.json"
 SYLLABUS_DIR = DATA_DIR / "syllabus"
 OUTPUT_DIR = BACKEND_ROOT / "output"
 INPUTS_DIR = BACKEND_ROOT / "inputs"
@@ -53,3 +55,23 @@ def save_local_output() -> bool:
     """Persist OCR + analysis artifacts under backend/output/ (enabled by default)."""
     flag = _env("SAVE_LOCAL_OUTPUT", "1").lower()
     return flag not in {"0", "false", "no", "off"}
+
+
+def azure_openai_api_key() -> str:
+    return _env("AZURE_OPENAI_API_KEY")
+
+
+def azure_openai_endpoint() -> str:
+    return _env("AZURE_OPENAI_ENDPOINT").rstrip("/")
+
+
+def azure_openai_chat_deployment() -> str:
+    return _env("AZURE_OPENAI_CHAT_DEPLOYMENT", "gpt-5-mini")
+
+
+def azure_openai_embedding_deployment() -> str:
+    return _env("AZURE_OPENAI_EMBEDDING_DEPLOYMENT")
+
+
+def azure_openai_api_version() -> str:
+    return _env("AZURE_OPENAI_API_VERSION", "2024-12-01-preview")

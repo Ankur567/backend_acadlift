@@ -71,7 +71,7 @@ def get_db() -> Generator[Session, None, None]:
             status_code=503,
             detail=(
                 "Postgres is disabled (SKIP_DATABASE=1). "
-                "Unset it and ensure RDS is reachable for profile APIs."
+                "Unset it and ensure Postgres is reachable for profile APIs."
             ),
         )
     session = get_session_factory()()

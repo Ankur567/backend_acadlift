@@ -1,0 +1,38 @@
+# Postgres for AcadLift, co-located with the API on the Lightsail host.
+# Usage (from this directory):
+#   cp .env.example .env   # set POSTGRES_PASSWORD
+#   docker compose up -d
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: acadlift-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: acadlift
+      POSTGRES_USER: acadlift
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    command:
+      - postgres
+      - -c
+      - shared_buffers=128MB
+      - -c
+      - max_connections=30
+      - -c
+      - work_mem=4MB
+      - -c
+      - maintenance_work_mem=32MB
+      - -c
+      - effective_cache_size=256MB
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    mem_limit: 350m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U acadlift -d acadlift"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  pgdata:

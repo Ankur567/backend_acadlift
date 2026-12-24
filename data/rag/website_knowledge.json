@@ -1,0 +1,606 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-16T04:48:21.013071+00:00",
+  "chunk_count": 31,
+  "embedding_model": null,
+  "sections": [
+    "AI Safety & Trust",
+    "Accounts & Onboarding",
+    "Capabilities & School Context",
+    "Competitive Positioning & Roadmap",
+    "Founding Team",
+    "How It Works (5-Stage Loop)",
+    "Live Script Diagnosis Examples",
+    "Live Student Pipeline",
+    "Market & Go-To-Market",
+    "Product Features",
+    "Product Overview",
+    "Technical Architecture",
+    "The Assessment Gap",
+    "Vision & Transparency",
+    "Workspace Hub",
+    "Workspaces"
+  ],
+  "chunks": [
+    {
+      "id": "layout-acadlift-site-title-core-positioning",
+      "section": "Product Overview",
+      "title": "AcadLift Site Title & Core Positioning",
+      "anchor": "/#top",
+      "source_file": "frontend/src/app/layout.tsx",
+      "keywords": [
+        "acadlift",
+        "marks to mastery",
+        "handwritten exams",
+        "learning intelligence",
+        "ocr"
+      ],
+      "content": "AcadLift — From marks to mastery\nSchool-wide learning intelligence from the handwritten exams students already write. AcadLift reads scripts, quotes concept-level evidence, and turns mistakes into Monday's teaching plan.\nHandwritten exam OCR, line-level concept diagnosis, Monday teacher actions, and 3-year school mastery intelligence."
+    },
+    {
+      "id": "marketing-data-platform-capabilities-indian-school-context",
+      "section": "Capabilities & School Context",
+      "title": "Platform Capabilities & Indian School Context",
+      "anchor": "/#features",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "capabilities",
+        "ocr",
+        "mathpix",
+        "latex",
+        "cbse",
+        "icse",
+        "classes 5-10",
+        "science",
+        "math",
+        "rbac"
+      ],
+      "content": "Handwritten Script OCR\nMathpix LaTeX Equations\nScientific Diagram Checks\nLine-Level Student Evidence\nClass Misconception Heatmaps\nLongitudinal Student Timelines\nPrintable Parent & Teacher Briefs\n3-Year Principal Cohort Lift\nTeacher Impact vs Review Load\nLive FastAPI Analysis Worker\nCBSE & ICSE Aligned\nClasses 5–10 Wedge\nPhysics · Chemistry · Biology · Mathematics\nZero New Exam Hardware\nNo Separate Student App Needed for Schools\nStrong · Partial · Weak · Uncertain Triage\nHuman-in-the-Loop Teacher Review\nTenant-Isolated School Data"
+    },
+    {
+      "id": "marketing-data-sample-handwritten-script-diagnoses-science-physics-maths",
+      "section": "Live Script Diagnosis Examples",
+      "title": "Sample Handwritten Script Diagnoses (Science, Physics, Maths)",
+      "anchor": "/#top",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "examples",
+        "handwriting",
+        "refraction",
+        "moment",
+        "quadratic",
+        "misconception",
+        "monday move",
+        "latex"
+      ],
+      "content": "Class 8 · Science\nCBSE · NCERT Ch. 10\nClass VIII-B · Light & Optics\nQ. 5\nWhy does a straw appear bent when placed in a glass of water?\nWhen we keep the straw inside water,\nthe water magnifies the straw so it appears bent\nMisconception quoted\nto our eyes when looking from outside the glass.\nMagnification ≠ Refraction of light\nStudent observed the visual effect accurately, but missed that light rays change speed and bend at the water–air boundary.\nRun a 4-minute coin-and-ray-bending demo on Monday, followed by 2 quick boundary-direction checks.\n9 of 32 students shared this gap\nHandwriting + Concept Grounding\nEvidence linked · Line 2\nClass 10 · Physics\nICSE · Rotational Mechanics\nClass X-A · Force & Motion\nQ. 1\nCalculate the moment of a 20 N force applied 50 cm perpendicular to a pivot.\nFormula:\nGiven force:\nDistance:\nSI conversion slip\nTherefore:\nCentimetre-to-metre conversion (÷10 vs ÷100)\nRotational equilibrium formula and substitution are 100% sound. Only the cm → m conversion slipped (0.5 m gives 10 N m)."
+    },
+    {
+      "id": "marketing-data-sample-handwritten-script-diagnoses-science-physics-maths-2",
+      "section": "Live Script Diagnosis Examples",
+      "title": "Sample Handwritten Script Diagnoses (Science, Physics, Maths) (Part 2)",
+      "anchor": "/#top",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "examples",
+        "handwriting",
+        "refraction",
+        "moment",
+        "quadratic",
+        "misconception",
+        "monday move",
+        "latex"
+      ],
+      "content": "Rotational equilibrium formula and substitution are 100% sound. Only the cm → m conversion slipped (0.5 m gives 10 N m).\nAssign a 3-item SI prefix warm-up before the next torque worksheet rather than reteaching the physics concept.\n12 of 32 students slipped on units\nMathpix LaTeX + Step Graph\nFormula Strong · Unit Slip\nClass 9 · Maths\nCBSE · Algebra & Roots\nClass IX-C · Quadratic Factorisation\nQ. 3\nFind the roots of x² − 7x + 12 = 0 by splitting the middle term.\nStep 1:\nStep 2:\nFactored:\nRoots:\nZero-product sign flip\nSign inversion when equating factors to zero\nMiddle-term split and grouping into (x − 4)(x − 3) = 0 are demonstrated cleanly; sign was inverted at the final step.\nHave students plug one found root back into x² − 7x + 12 = 0 as a 15-second self-verification habit.\n7 of 34 students inverted root signs\nSymbolic Step Verifier\n3/4 Steps Demonstrated\n\\text{Moment} = F \\times d\nF = 20\\text{ N}\n50\\text{ cm} = 5\\text{ m}\nM = 20 \\times 5 = 100\\text{ N m}\n, math:\n(x - 4)(x - 3) = 0\nx = -4 \\;\\text{ or }\\; x = -3"
+    },
+    {
+      "id": "marketing-data-four-diagnostic-signals-beyond-a-report-card-score",
+      "section": "The Assessment Gap",
+      "title": "Four Diagnostic Signals Beyond a Report Card Score",
+      "anchor": "/#problem",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "assessment gap",
+        "report card",
+        "68/100",
+        "misconception",
+        "early signal",
+        "intervention",
+        "progress loop"
+      ],
+      "content": "Which exact concept broke down?\nSeparates formula mastery from unit-conversion slips, diagram-label errors, or causal misunderstandings.\nLine-level evidence\nEARLY SIGNAL\nWho needs help this week?\nGroups the exact 7 students struggling with ray direction before a unit test becomes a board-exam gap.\nNamed student cohorts\nWhat should the teacher do on Monday?\nRecommends a specific 5-minute classroom demo and targeted 3-question check—not generic analytics charts.\nReady-to-run lesson move\nPROGRESS LOOP\nDid understanding actually improve?\nTracks whether retaught concepts turn from Partial to Strong across subsequent assessments and academic years.\nMulti-year cohort lift"
+    },
+    {
+      "id": "marketing-data-the-5-stage-closed-learning-intelligence-loop",
+      "section": "How It Works (5-Stage Loop)",
+      "title": "The 5-Stage Closed Learning Intelligence Loop",
+      "anchor": "/#loop",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "how it works",
+        "capture",
+        "understand",
+        "diagnose",
+        "intervene",
+        "measure",
+        "workflow",
+        "upload",
+        "ocr"
+      ],
+      "content": "CAPTURE\nLive today\nUpload the handwritten papers schools already run\nNo special OMR sheets, no new test format, and no separate student app required for school workflows. Drop PDFs, up to 40 ordered page photos, or separate Question + Answer scripts.\nPDF · JPG · PNG · WEBP · MD\nUNDERSTAND\nMultimodal OCR parses handwriting, math & diagrams\nAcadLift inventories every question on the paper, transcribes messy student handwriting, parses multi-line equations into LaTeX, and inspects scientific ray and force diagrams.\nHandwriting + LaTeX + Diagrams\nDIAGNOSE\nPinpoint concept-level evidence behind every answer\nInstead of an opaque numeric deduction, every response is classified as Strong, Partial, Weak, or Uncertain—quoting the exact student line that triggered the finding.\nSTRONG · PARTIAL · WEAK · REVIEW\nINTERVENE\nDemo + Expanding\nTurn repeated mistakes into Monday’s teaching plan\nWhen 12 students make the same unit slip or refraction confusion, AcadLift clusters them automatically and drafts plain-language reteaching moves and student practice sets.\nAssessment → Monday Action\nMEASURE"
+    },
+    {
+      "id": "marketing-data-the-5-stage-closed-learning-intelligence-loop-2",
+      "section": "How It Works (5-Stage Loop)",
+      "title": "The 5-Stage Closed Learning Intelligence Loop (Part 2)",
+      "anchor": "/#loop",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "how it works",
+        "capture",
+        "understand",
+        "diagnose",
+        "intervene",
+        "measure",
+        "workflow",
+        "upload",
+        "ocr"
+      ],
+      "content": "MEASURE\nCompound academic lift across terms and cohorts\nPrincipals and academic heads see demonstrated understanding move term-over-term across sections, subjects, and teachers—closing the loop from exam script to institutional health.\n+14 pt Cohort Lift View\nCombined or split Question & Answer uploads\nOriginal scan preserved beside AI reading\nBatch-ready asynchronous intake queue\nTextract + Mathpix LaTeX equation extraction\nAutomatic question-to-answer alignment\nUncertainty flags on illegible ink or sketches\nRubric & curriculum-grounded evaluation\nQuoted line evidence + suggested correction\nAmbiguous answers routed to teacher review\nClass-wide misconception clustering\nSpecific 5-minute reteaching suggestions\nPrintable, parent-friendly student briefs\nSupport-cohort shrinkage monitoring\nTeacher impact balanced against review load"
+    },
+    {
+      "id": "marketing-data-pedagogical-guardrails-school-data-isolation",
+      "section": "AI Safety & Trust",
+      "title": "Pedagogical Guardrails & School Data Isolation",
+      "anchor": "/#architecture",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "trust",
+        "safety",
+        "explainable",
+        "curriculum",
+        "evidence",
+        "uncertain",
+        "human in the loop",
+        "privacy",
+        "security",
+        "rbac",
+        "tenant isolation"
+      ],
+      "content": "Curriculum-Grounded\nAnchored to CBSE & ICSE syllabus concepts, expected learning outcomes, and teacher-approved rubrics so feedback stays syllabi-accurate.\nNCERT · CBSE · ICSE\nEvidence-Linked\nEvery AI observation quotes the exact line, step, or diagram label from the student’s script alongside the original scan.\nZero black-box scores\nUncertainty-Aware\nCrossed-out working, faint pencil sketches, or ambiguous reasoning are explicitly flagged UNCERTAIN for human educator sign-off.\nTeacher stays in command\nTenant-Isolated School Data\nRole-based access across Principal, Teacher, and Student workspaces with Cognito JWT verification, encrypted storage, and school separation.\nEnterprise RBAC + Audit"
+    },
+    {
+      "id": "marketing-data-cloud-ai-architecture-stack-next-js-fastapi-textract-mathpix-bed",
+      "section": "Technical Architecture",
+      "title": "Cloud & AI Architecture Stack (Next.js, FastAPI, Textract, Mathpix, Bedrock, S3)",
+      "anchor": "/#architecture",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "architecture",
+        "tech stack",
+        "aws",
+        "nextjs",
+        "fastapi",
+        "s3",
+        "textract",
+        "mathpix",
+        "bedrock",
+        "cognito",
+        "llm"
+      ],
+      "content": "CLIENT & WORKSPACES\nNext.js 16 · React 19 · KaTeX\nTeacher, Principal & Live Student apps with Amplify Cognito auth\nASYNC INTAKE & JOBS\nFastAPI · Queued Workers · S3\nNon-blocking multi-page PDF/image ingestion & artifact streaming\nOPTICAL & MATH PARSING\nAWS Textract · Mathpix OCR\nHandwriting transcription, LaTeX math, and question inventory\nRUBRIC REASONING\nMulti-Pass Structured LLM · Bedrock\nQuestion mapping, evidence extraction & concept mastery JSON"
+    },
+    {
+      "id": "marketing-data-india-school-market-udise-2024-25-b2b-saas-rollout",
+      "section": "Market & Go-To-Market",
+      "title": "India School Market (UDISE+ 2024–25) & B2B SaaS Rollout",
+      "anchor": "/#investors",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "market",
+        "india",
+        "udise",
+        "schools",
+        "students",
+        "b2b",
+        "saas",
+        "pricing",
+        "pilot",
+        "gtm",
+        "subscription"
+      ],
+      "content": "14.71 Lakh Schools across India — Recurring paper-exam workflow nationwide\n24.69 Crore Students enrolled — Writing unit tests, midterms & finals every term\n3.4 Lakh Recognized private unaided schools — High academic accountability & parent expectations\nSchools across India\nRecurring paper-exam workflow nationwide\nStudents enrolled\nWriting unit tests, midterms & finals every term\nRecognized private unaided schools\nHigh academic accountability & parent expectations\nPHASE 01\nTeacher Design Partners\nCo-calibrate rubric accuracy, OCR edge cases, and Monday reteaching usefulness with Science & Math departments.\nMetric: Teacher agreement rate\nPHASE 02\nPaid School Pilots\nRun across Classes 5–10 during unit-test and terminal exam cycles to prove turnaround speed and intervention lift.\nMetric: Turnaround time & weekly usage\nPHASE 03\nAnnual Campus & Chain SaaS\nConvert pilots into recurring B2B annual school subscriptions priced by students assessed + assessment volume.\nMetric: Multi-class NRR & chain expansion"
+    },
+    {
+      "id": "marketing-data-competitors-smartail-deepgrade-assessprep-ei-asset-product-roadm",
+      "section": "Competitive Positioning & Roadmap",
+      "title": "Competitors (Smartail DeepGrade, AssessPrep, Ei ASSET) & Product Roadmap",
+      "anchor": "/#investors",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "competitors",
+        "comparison",
+        "smartail",
+        "deepgrade",
+        "assessprep",
+        "ei asset",
+        "roadmap",
+        "live today",
+        "next 90 days"
+      ],
+      "content": "Smartail DeepGrade\nHandwritten grading + school analytics\nStrong grading automation\nAssessPrep\nDigital assessment workflows + AI grading\nRequires digital/platform exam shifts\nEi ASSET\nPeriodic standardized conceptual diagnostics\nExternal benchmark test, not everyday school exams\nBUILT & LIVE TODAY\nWorking Assessment Pipeline\nNEXT 90 DAYS\nSchool Validation & Pilots\nFastAPI intake + queued background jobs\nHandwriting & math OCR via Textract / Mathpix\nQuestion-level LLM rubric & evidence analysis\nS3 artifact storage + Cognito auth + Live Student UI\nInteractive Teacher & 3-Year Principal product workspaces\nTeacher-reviewed gold evaluation benchmark set\nDesign-partner school pilot deployments\nPer-page inference unit-economics optimization\nClosed-loop post-intervention mastery tracking"
+    },
+    {
+      "id": "marketing-data-acadlift-founders-ankur-manna-alok-guha",
+      "section": "Founding Team",
+      "title": "AcadLift Founders (Ankur Manna & Alok Guha)",
+      "anchor": "/#investors",
+      "source_file": "frontend/src/components/marketing/marketing-data.ts",
+      "keywords": [
+        "founders",
+        "team",
+        "ankur manna",
+        "alok guha",
+        "jadavpur university",
+        "omnirises",
+        "who built"
+      ],
+      "content": "Ankur Manna\nCo-Founder · AI Product Engineering\nJadavpur University\nHands-on AI product builder across Python, FastAPI, multimodal LLM pipelines, agentic evaluation workflows, and full-stack cloud engineering.\nAI Architecture & Product Velocity\nAlok Guha\nCo-Founder · Technology & Strategy\nCTO, OmniRises Technologies\nTechnology entrepreneur and enterprise CTO experienced in architecting resilient cloud platforms, scaling engineering teams, and institutional B2B delivery.\nEnterprise Scale & Go-To-Market"
+    },
+    {
+      "id": "marketing-page-complete-product-suite-ocr-evidence-latex-heatmaps-reports-longi",
+      "section": "Product Features",
+      "title": "Complete Product Suite: OCR, Evidence, LaTeX, Heatmaps, Reports & Longitudinal Tracking",
+      "anchor": "/#features",
+      "source_file": "frontend/src/components/marketing/marketing-page.tsx",
+      "keywords": [
+        "features",
+        "handwritten",
+        "side by side",
+        "line level",
+        "rubric",
+        "latex",
+        "diagram",
+        "heatmap",
+        "misconception",
+        "parent report",
+        "timeline",
+        "principal"
+      ],
+      "content": "Every capability needed to move a school from marks to mastery.\nTry the app\n\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f} \\implies f = +15\\text{ cm}\nSI prefix conversion\nRay normal direction\nOpen Dashboard\nComplete Product Suite\nBuilt end-to-end across optical reading, mathematical reasoning, classroom action, and multi-year leadership oversight.\nUpload multi-page PDFs or up to 40 phone photos. AcadLift keeps the original handwritten page locked right beside its structured transcription so educators verify every word in seconds.\nLine-Level Evidence & Corrections\nEvery diagnostic badge quotes the exact line from the student’s script and shows the constructive correction when a step slips.\nPowered by Mathpix LaTeX extraction and multimodal inspection—verifying algebraic steps, SI units, ray arrows, and force labels.\nSpot when 12 students share the exact same conceptual bottleneck so Monday’s first 10 minutes fix the root cause for the whole room.\nPrint-Ready Learning Reports"
+    },
+    {
+      "id": "marketing-page-complete-product-suite-ocr-evidence-latex-heatmaps-reports-longi-2",
+      "section": "Product Features",
+      "title": "Complete Product Suite: OCR, Evidence, LaTeX, Heatmaps, Reports & Longitudinal Tracking (Part 2)",
+      "anchor": "/#features",
+      "source_file": "frontend/src/components/marketing/marketing-page.tsx",
+      "keywords": [
+        "features",
+        "handwritten",
+        "side by side",
+        "line level",
+        "rubric",
+        "latex",
+        "diagram",
+        "heatmap",
+        "misconception",
+        "parent report",
+        "timeline",
+        "principal"
+      ],
+      "content": "Print-Ready Learning Reports\nTransform parent-teacher meetings with clean, printable 1-page briefs detailing demonstrated strengths, focus concepts, and home practice.\nAarav · Term Brief\nStrengths + 3 practice items\nPreview\nFollow each learner across every unit test and exam. AcadLift remembers whether last month’s unit-conversion gap was resolved on this month’s paper—turning progress into a narrative, not isolated tests.\nCompare 3-year cohort trajectories and balance teacher grading load against student lift—empowering supportive leadership, never punitive leaderboards.\nOn-time reviews\n61% → 91% across 12 sections\nPan · Zoom · Synced Source Side-by-Side Handwritten Script & AI Reader\nOriginal Answer Scan · p.02 125% Refractive index increases so light bends towards normal...\nAligned Question Inventory Matched · Q4(b) Correctly linked optical density increase to ray bending towards the normal . All 2 rubric criteria met.\nRubric Coverage 2 / 3 Met Quoted: “50 cm = 5 m” → Should be 0.5 m Math Equations & Diagram Checks\nParsed LaTeX Step Formula Valid Class Misconception Clustering"
+    },
+    {
+      "id": "marketing-page-complete-product-suite-ocr-evidence-latex-heatmaps-reports-longi-3",
+      "section": "Product Features",
+      "title": "Complete Product Suite: OCR, Evidence, LaTeX, Heatmaps, Reports & Longitudinal Tracking (Part 3)",
+      "anchor": "/#features",
+      "source_file": "frontend/src/components/marketing/marketing-page.tsx",
+      "keywords": [
+        "features",
+        "handwritten",
+        "side by side",
+        "line level",
+        "rubric",
+        "latex",
+        "diagram",
+        "heatmap",
+        "misconception",
+        "parent report",
+        "timeline",
+        "principal"
+      ],
+      "content": "Parsed LaTeX Step Formula Valid Class Misconception Clustering\n54% → 82% Demonstrated Mastery Longitudinal Student Mastery Timelines\nUT-1 → Midterm → UT-2 → Pre-Board +28 pts Principal Cohort & Workload Intelligence"
+    },
+    {
+      "id": "marketing-page-acadlift-hero-overview-core-value-proposition",
+      "section": "Product Overview",
+      "title": "AcadLift Hero Overview & Core Value Proposition",
+      "anchor": "/#top",
+      "source_file": "frontend/src/components/marketing/marketing-page.tsx",
+      "keywords": [
+        "what is acadlift",
+        "overview",
+        "marks to mastery",
+        "handwritten exams",
+        "aws",
+        "cbse",
+        "icse",
+        "monday teaching plan"
+      ],
+      "content": "From marks to mastery.\nExplore Live Workspaces\nBuilt for the three school decisions that matter.\nHandwritten Assessment Intelligence\nBuilt on AWS\nSchool-wide learning intelligence from the handwritten exams students already write. AcadLift reads student scripts, quotes concept-level evidence, and turns recurring mistakes into Monday’s teaching plan.\nAnalyse a Real Paper\nSee how it works\nZero New Format\nOrdinary pen-and-paper exams\n3 Role Workspaces\nTeacher · Principal · Live Student\nCBSE & ICSE\nClasses 5–10 · Science & Math\nThree Ways Into AcadLift\nSwitch roles below to preview the interactive Teacher workspace, 3-Year Principal analytics, or the live FastAPI OCR student pipeline."
+    },
+    {
+      "id": "marketing-page-our-north-star-workspace-launchpad-live-vs-demo-transparency-not",
+      "section": "Vision & Transparency",
+      "title": "Our North Star, Workspace Launchpad & Live vs Demo Transparency Note",
+      "anchor": "/#top",
+      "source_file": "frontend/src/components/marketing/marketing-page.tsx",
+      "keywords": [
+        "north star",
+        "vision",
+        "demo",
+        "live",
+        "transparency",
+        "scope",
+        "mock data",
+        "student workspace",
+        "teacher workspace",
+        "principal"
+      ],
+      "content": "Our North Star\nEvery exam should make the next lesson smarter.\nAcadLift turns ordinary school assessments into a compounding cycle of concept evidence, Monday teaching clarity, and institutional improvement.\nMathpix · Bedrock · S3 · Cognito\nTechnical Evaluation Partners\nCBSE & ICSE Design-Partner Schools\nTeacher Workspace\nClass 10A overview, answer review & parent reports\nEnter demo\nPrincipal Command\n3-year cohort lift, named students & teacher balance\nOpen analytics\nLive Paper Pipeline\nUpload any real PDF or page photos to FastAPI + OCR\nWorkspace Hub\nTeacher Demo\nPrincipal Analytics\nLive Student OCR\nScope & Transparency Note:\nRun live OCR From marks to mastery · Built for Indian schools by Ankur Manna & Alok Guha"
+    },
+    {
+      "id": "investor-sections-why-report-card-marks-68-100-miss-student-understanding",
+      "section": "The Assessment Gap",
+      "title": "Why Report Card Marks (68/100) Miss Student Understanding",
+      "anchor": "/#problem",
+      "source_file": "frontend/src/components/marketing/investor-sections.tsx",
+      "keywords": [
+        "problem",
+        "marks",
+        "understanding",
+        "68/100",
+        "report card",
+        "diagnostic"
+      ],
+      "content": "Schools measure marks. But cannot see understanding.\nPhysics · Force & Light\nGrade B2\nClass Rank\n14th of 32\nStatic PDF\nActionable Next Lesson\nThe Assessment Gap\nEvery handwritten unit test and terminal exam contains rich diagnostic signals about how a child reasons—yet almost all of it gets compressed into a single silent number.\nDoes 68 mean weak concepts, careless unit conversions, incomplete diagrams, or rushing on section C? Neither the teacher, parent, nor principal can tell.\nWhat a report card says Term Assessment / 100 A score. A rank. Very little direction."
+    },
+    {
+      "id": "investor-sections-paper-in-monday-teaching-clarity-out",
+      "section": "How It Works (5-Stage Loop)",
+      "title": "Paper In, Monday Teaching Clarity Out",
+      "anchor": "/#loop",
+      "source_file": "frontend/src/components/marketing/investor-sections.tsx",
+      "keywords": [
+        "closed loop",
+        "zero new hardware",
+        "no student app",
+        "paper exams"
+      ],
+      "content": "Intelligence layered onto exams schools already run.\nLive today\nZero new exam hardware. No separate student app required for core school adoption. Paper in, Monday teaching clarity out.\nWhat happens at this stage\nsetPaused(true)} onMouseLeave= > The 5-Stage Closed Loop\nSTEP ·"
+    },
+    {
+      "id": "investor-sections-explainable-assessment-ai-working-fastapi-pipeline-on-aws",
+      "section": "AI Safety & Trust",
+      "title": "Explainable Assessment AI & Working FastAPI Pipeline on AWS",
+      "anchor": "/#architecture",
+      "source_file": "frontend/src/components/marketing/investor-sections.tsx",
+      "keywords": [
+        "explainable",
+        "overconfident",
+        "strong",
+        "partial",
+        "weak",
+        "uncertain",
+        "aws",
+        "fastapi",
+        "s3",
+        "rbac"
+      ],
+      "content": "Assessment AI must be explainable, not overconfident.\nPedagogical Safety & AI Architecture\nSTRONG\nPARTIAL\nWEAK\nUNCERTAIN → HUMAN\nPrototype live today: Next.js /api/v1 proxy → FastAPI async jobs → Mathpix OCR + Bedrock analysis on S3.\nRBAC · Encrypted Artifacts · Per-School Isolation\nAsync · Tenant-Isolated · Cost-Aware Inference Working FastAPI pipeline on AWS."
+    },
+    {
+      "id": "investor-sections-india-beachhead-wedge-why-acadlift-wins-b2b-school-saas-team",
+      "section": "Market & Go-To-Market",
+      "title": "India Beachhead Wedge, Why AcadLift Wins, B2B School SaaS & Team",
+      "anchor": "/#investors",
+      "source_file": "frontend/src/components/marketing/investor-sections.tsx",
+      "keywords": [
+        "beachhead",
+        "private cbse icse",
+        "b2b saas",
+        "annual institutional contract",
+        "per-student",
+        "pricing",
+        "founders",
+        "competitive"
+      ],
+      "content": "A massive Indian school workflow. A sharp initial wedge.\nMarket & Institutional Wedge\nWe start with a disciplined, high-willingness-to-pay institutional beachhead rather than an inflated all-schools TAM—selling annual B2B SaaS to the school, not individual consumer subscriptions.\nHigh parent accountability, dense diagram-and-equation handwritten exams, and recurring assessment cycles every 6–8 weeks.\nSource: Ministry of Education, UDISE+ 2024–25. Private unaided schools represent the broader category from which our urban CBSE/ICSE wedge is selected.\nWhy AcadLift Wins\nCompetitors already offer grading automation or external diagnostics. AcadLift focuses relentlessly on turning ordinary weekly school papers into Monday classroom action.\nAcadLift’s Closed-Loop Bet\nEveryday handwritten exam → Quoted concept evidence → Monday teacher action → Multi-year school mastery lift.\nB2B School SaaS Model\nAnnual per-student + assessment-volume subscription with natural expansion from single-department pilots to full-campus and multi-campus school chains.\nFounding Team"
+    },
+    {
+      "id": "investor-sections-india-beachhead-wedge-why-acadlift-wins-b2b-school-saas-team-2",
+      "section": "Market & Go-To-Market",
+      "title": "India Beachhead Wedge, Why AcadLift Wins, B2B School SaaS & Team (Part 2)",
+      "anchor": "/#investors",
+      "source_file": "frontend/src/components/marketing/investor-sections.tsx",
+      "keywords": [
+        "beachhead",
+        "private cbse icse",
+        "b2b saas",
+        "annual institutional contract",
+        "per-student",
+        "pricing",
+        "founders",
+        "competitive"
+      ],
+      "content": "Founding Team\nAI product velocity meets enterprise B2B execution.\nTranslating multimodal AI capability into a dependable institutional workflow Indian schools can adopt seamlessly.\nDisciplined Beachhead Customer Private CBSE & ICSE Schools · Classes 5–10 · Science & Math First\nCategory Positioning The category exists. Our wedge closes the instructional loop.\nAnnual Institutional Contract Sold to the school—compounding across every exam cycle."
+    },
+    {
+      "id": "workspace-showcase-teacher-workspace-class-overview-misconception-clustering-parent",
+      "section": "Workspaces",
+      "title": "Teacher Workspace: Class Overview, Misconception Clustering & Parent Reports",
+      "anchor": "/#workspaces",
+      "source_file": "frontend/src/components/marketing/workspace-showcase.tsx",
+      "keywords": [
+        "teacher workspace",
+        "reteach",
+        "misconceptions",
+        "parent brief",
+        "answer review",
+        "class 10a"
+      ],
+      "content": "SI unit conversion (cm → m)\n12 students\nMoment arm perpendicularity\n8 students\nFree-body force arrow labels\n6 students\nClass roll\nSection 10A\nDemonstrated\n+6 pts vs UT-1\nShared unit slip\nParent brief\nPrint-ready PDF\n, label:\nF = 20\\text{ N}, \\quad 50\\text{ cm} = 5\\text{ m} \\implies M = 100\\text{ N m}\nClass 10A · Physics · Delhi Public School\nForce & Rotational Equilibrium · Assessment Review\n18 Reviewed\n7 Need Focus\nRecurring Class Misconceptions\nAuto-clustered\nAarav Mehta · Q1 Evidence\nPartial\nQuoted student working:\nNext practice: 3 quick centimetre-to-metre conversions before rotational word problems."
+    },
+    {
+      "id": "workspace-showcase-principal-command-3-year-school-learning-health-cohort-lift",
+      "section": "Workspaces",
+      "title": "Principal Command: 3-Year School Learning Health & Cohort Lift",
+      "anchor": "/#workspaces",
+      "source_file": "frontend/src/components/marketing/workspace-showcase.tsx",
+      "keywords": [
+        "principal workspace",
+        "principal command",
+        "3-year",
+        "cohort lift",
+        "support cohort",
+        "school leaders",
+        "workload"
+      ],
+      "content": "Strong (54%)\nPartial (35%)\nSupport (11%)\n370 Students · 12 Sections · 3 Academic Years\nInstitutional Learning Health (AY 2023–24 → 2025–26)\nCurrent School Roll Share\nMonday Leadership Brief\n+ 3-year mastery lift Demonstrated Understanding · Term-by-Term Cohort Trajectory\nSupport cohort fell 28% → 11% ; Class 8C Science flagged for review-load rebalancing."
+    },
+    {
+      "id": "workspace-showcase-student-live-paper-pipeline-file-formats-stages-live-ocr-executi",
+      "section": "Workspaces",
+      "title": "Student & Live Paper Pipeline: File Formats, Stages & Live OCR Execution",
+      "anchor": "/#workspaces",
+      "source_file": "frontend/src/components/marketing/workspace-showcase.tsx",
+      "keywords": [
+        "student workspace",
+        "live pipeline",
+        "upload",
+        "pdf",
+        "png",
+        "jpeg",
+        "webp",
+        "25 mb",
+        "40 photos",
+        "separate",
+        "combined"
+      ],
+      "content": "Queued Intake\nPDF / up to 40 page photos validated & stored in S3\nOptical & Math OCR\nTextract + Mathpix extracting handwriting & LaTeX\nRubric & Evidence Pass\nInventorying questions & quoting line-level reasoning\nMastery Report Ready\nStrong / Partial / Weak breakdown + focused practice\nReal Backend Execution · /api/v1/submissions → FastAPI\nUpload a Real Handwritten Script & Watch It Parse Live\nProduction Pipeline\nActive\nSupports single combined answer scripts or separate Question Paper + Handwritten Answer Sheet uploads. Returns requirement coverage, quoted evidence, and next-step practice.\nPDF · PNG · JPEG · WEBP · TXT · MD\nRun Live Analysis\nActive )}\nSeparate or Combined Q&A Mode Max 25 MB / file Test AcadLift with your own phone photos or scanned PDF"
+    },
+    {
+      "id": "workspace-showcase-three-school-decisions-teacher-principal-student-workspaces",
+      "section": "Workspaces",
+      "title": "Three School Decisions: Teacher, Principal & Student Workspaces",
+      "anchor": "/#workspaces",
+      "source_file": "frontend/src/components/marketing/workspace-showcase.tsx",
+      "keywords": [
+        "teacher",
+        "principal",
+        "student",
+        "decisions",
+        "demo",
+        "live backend"
+      ],
+      "content": "AcadLift workspaces\nDECISION 01 · FOR TEACHERS\nLess spreadsheet tallying. More targeted Monday teaching.\nSee your morning class brief, inspect original handwritten scans beside AI transcriptions, review uncertain flags, and print parent-ready student learning reports.\nSide-by-side handwritten page viewer with zoom & line quotes\nAutomatic misconception grouping across all 30+ students\nOne-click printable student & parent discussion reports\nEnter Teacher Workspace\nPreview Printable Report\nDECISION 02 · FOR SCHOOL LEADERS\nOne institutional view across cohorts, sections & teachers.\nTrack multi-year demonstrated understanding, see whether support cohorts are shrinking, and balance teacher review load against real student progress—without toxic rankings.\n3-year longitudinal mastery & support-cohort trajectory\nNamed students needing timely intervention, not buried averages\nTeacher impact vs. grading load matrix for academic coaching\nEnter Principal Analytics\nInspect 3-Year Impact\nDECISION 03 · FOR STUDENTS & LIVE EVALUATION\nA clear path beyond 68/100—powered by our live backend."
+    },
+    {
+      "id": "workspace-showcase-three-school-decisions-teacher-principal-student-workspaces-2",
+      "section": "Workspaces",
+      "title": "Three School Decisions: Teacher, Principal & Student Workspaces (Part 2)",
+      "anchor": "/#workspaces",
+      "source_file": "frontend/src/components/marketing/workspace-showcase.tsx",
+      "keywords": [
+        "teacher",
+        "principal",
+        "student",
+        "decisions",
+        "demo",
+        "live backend"
+      ],
+      "content": "A clear path beyond 68/100—powered by our live backend.\nUpload any real handwritten test paper right now. AcadLift runs OCR, inventories questions, maps answers against requirements, and generates concept-level feedback live.\nUpload combined scripts or split Question + Answer files\nDemonstrated, Partial & Needs-Practice breakdown per question\nActionable practice prompts instead of discouraging red ink\nUpload a Paper Live\nOpen Workspace Switcher\n(\"teacher\"); const metaByTab: Record"
+    },
+    {
+      "id": "landing-app-home-app-choosing-teacher-principal-or-live-student-workspac",
+      "section": "Workspace Hub",
+      "title": "App Home (/app) — Choosing Teacher, Principal, or Live Student Workspace",
+      "anchor": "/app",
+      "source_file": "frontend/src/components/landing.tsx",
+      "keywords": [
+        "app home",
+        "workspace chooser",
+        "teacher view",
+        "principal view",
+        "student view",
+        "school telescope"
+      ],
+      "content": "Signed in\nSign out\nSign in\nLearning intelligence\nUnderstand how students think.\nChoose a workspace. Explore the teacher demo, school-wide principal analytics, or analyse a real handwritten paper through the live pipeline.\nTeacher view\nSimple daily insights for non-tech-savvy teachers: see how your class did, the top 3 points to re-teach tomorrow, and who needs help right now.\nTelescopic view across 1,000 students: zoom from all 25 classes → one class → subject & teacher → exact student missing points.\nUpload a PDF or page images. AcadLift runs OCR and analysis, then shows live results.\nStart live analysis\nTeacher & principal use mock data\nStudent view talks to `/api/v1` → FastAPI\nOpen teacher view Principal view\nOpen school telescope Student view"
+    },
+    {
+      "id": "student-live-live-paper-upload-rules-accepted-formats-pipeline-stages",
+      "section": "Live Student Pipeline",
+      "title": "Live Paper Upload Rules, Accepted Formats & Pipeline Stages",
+      "anchor": "/student",
+      "source_file": "frontend/src/components/student-live.tsx",
+      "keywords": [
+        "upload",
+        "formats",
+        "pdf",
+        "images",
+        "40 images",
+        "25 mb",
+        "txt",
+        "md",
+        "ocr",
+        "manual review",
+        "pipeline stages"
+      ],
+      "content": "Queued for analysis\nYour submission is waiting for the analysis worker.\nReading the paper\nDocument OCR is extracting handwritten and printed text.\nAssessing understanding\nQuestions and answers are extracted, mapped, evaluated, and validated.\nAnalysis ready\nLearning insights are ready for review.\nManual review required\nExtraction or mapping verification detected critical ambiguities that require review before grading.\nAnalysis failed\nSomething went wrong while processing this submission.\nUpload registered\nOCR processing\nExtracting questions and answers\nMatching answers to questions\nEvaluating answers\nValidating evaluations\nGenerating learning profile\nReport ready\nReport ready · review required\nDrop a PDF, page images, or text\nOne PDF, one text file, or up to 40 images · not mixed · 25 MB each\nUnknown time\nReview required\n) return\nPhysics paper analysis\nCould not load previous evaluations\nQuestion paper\nAnswer script\nUpload failed\nUpload question paper and answers\nExtract questions\nMap answers\nSee the evidence\nUpload the combined paper\nExtract questions and answers"
+    },
+    {
+      "id": "student-live-live-paper-upload-rules-accepted-formats-pipeline-stages-2",
+      "section": "Live Student Pipeline",
+      "title": "Live Paper Upload Rules, Accepted Formats & Pipeline Stages (Part 2)",
+      "anchor": "/student",
+      "source_file": "frontend/src/components/student-live.tsx",
+      "keywords": [
+        "upload",
+        "formats",
+        "pdf",
+        "images",
+        "40 images",
+        "25 mb",
+        "txt",
+        "md",
+        "ocr",
+        "manual review",
+        "pipeline stages"
+      ],
+      "content": "Extract questions and answers\nMap within the paper\nUpload the question paper and answer script separately. AcadLift extracts questions first, then maps student answers.\nUpload one PDF or ordered page photos where questions and answers appear together. AcadLift extracts both, then maps them.\nUntitled paper\ne.g. Physics, Quantum Physics\nDrop the question paper\nDrop the answer script\nDrop the combined paper\n| OutcomeCategoryV41>(\nFailed to load submission\nReading paper\nThe job completed but no assessable questions were returned."
+    },
+    {
+      "id": "signup-view-signing-up-roles-verification-email-or-mobile-via-aws-cognito",
+      "section": "Accounts & Onboarding",
+      "title": "Signing Up, Roles & Verification (Email or Mobile via AWS Cognito)",
+      "anchor": "/signup",
+      "source_file": "frontend/src/components/auth/signup-view.tsx",
+      "keywords": [
+        "sign up",
+        "login",
+        "account",
+        "email",
+        "mobile",
+        "phone",
+        "teacher",
+        "principal",
+        "student",
+        "onboarding",
+        "cognito"
+      ],
+      "content": "I am a\nPassword\nMin 8 chars with upper, lower, and a number.\nVerification code\nTeacher\nPrincipal\nStudent\nCould not create account\n, next.startsWith(\n) ? next :\nCould not confirm account\nCould not resend code\nCreate your account\nConfirm your account\nUse email or mobile. You will complete your teacher, principal, or student profile next.\nEnter the verification code we emailed you.\nEnter the verification code we texted you.\n, label:\nMobile number\nConfirm and continue\nSign in\nResend code"
+    }
+  ]
+}
